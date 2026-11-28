@@ -11,6 +11,7 @@
   "privacyPolicyUrl": "https://vibsync.com/privacy",
   "repository": "https://github.com/loosedays/vibsync-mcp",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "mcp",
     "team-memory",
