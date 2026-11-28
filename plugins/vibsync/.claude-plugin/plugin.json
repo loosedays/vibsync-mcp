@@ -7,8 +7,11 @@
     "email": "support@vibsync.com",
     "url": "https://loosedays.jp"
   },
-  "homepage": "https://vibsync.com/getting-started",
+  "homepage": "https://vibsync.com",
+  "documentationUrl": "https://vibsync.com/getting-started",
+  "supportUrl": "mailto:support@vibsync.com",
   "privacyPolicyUrl": "https://vibsync.com/privacy",
+  "termsOfServiceUrl": "https://vibsync.com/terms",
   "repository": "https://github.com/loosedays/vibsync-mcp",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
